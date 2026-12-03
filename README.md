@@ -44,7 +44,7 @@ Name | Description | Deal
 
 Name | Description | Deal
 ---- | ----------- | ----
-<!-- Add design tools (icons, generators, design systems, etc.) here -->
+[Taskade Genesis](https://www.taskade.com/pricing) | Type the job. Taskade Genesis turns one prompt into a working app—a CRM, client portal, booking page, or invoice tracker—and hosts it. | **30% OFF** the first year on a yearly plan with code **CYBER** (new subscribers; through Dec 31, 2026 PT)
 
 ---
 
